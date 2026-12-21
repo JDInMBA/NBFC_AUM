@@ -8,7 +8,9 @@
       "affiliation": "Symbiosis Institute of Management Studies, Symbiosis International (Deemed University), Pune, India"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
   "version": "1.0.0",
   "keywords": [
     "credit growth",
