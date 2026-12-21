@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Replication package: How Much of Credit Growth Is Already Decided? Carry, Origination and the Loan Books of Indian Non-Banking Financial Companies"
+authors:
+  - family-names: Deore
+    given-names: Jay Raviraj
+    affiliation: "Symbiosis Institute of Management Studies, Symbiosis International (Deemed University), Pune, India"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/JDInMBA/NBFC_AUM"
+keywords: [credit growth, loan-book forecasting, run-off kernel, machine learning, non-banking financial companies]

@@ -1,0 +1,24 @@
+# Exact environment used to produce every file in results/, figures/ and paper/.
+# Python 3.14.2. Install in a virtual environment:  python3.14 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# On this environment every result file is reproduced byte for byte. Other versions
+# reproduce the simulated data exactly but optimiser outputs can differ slightly
+# (see Appendix B of the manuscript).
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+patsy==1.0.3
+python-dateutil==4.0.0
+tzdata==2026.6
+packaging==26.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+pillow==13.0.0
+pyparsing==3.3.3

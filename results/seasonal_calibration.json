@@ -1,0 +1,23 @@
+{
+ "window": "Q1 FY2019-Q4 FY2022 excluding Q1 FY2021 and Q1 FY2022",
+ "first_origin": 16,
+ "seas_amp_max": 0.354,
+ "CAGL": {
+  "amplitude": 0.354,
+  "vector": [
+   -0.039,
+   -0.262,
+   0.08,
+   0.221
+  ]
+ },
+ "Chola": {
+  "amplitude": 0.132,
+  "vector": [
+   0.091,
+   -0.096,
+   0.004,
+   0.001
+  ]
+ }
+}

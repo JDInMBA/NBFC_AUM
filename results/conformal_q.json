@@ -1,0 +1,437 @@
+{
+ "CS": "CS2",
+ "q": {
+  "H|GBM-D|1|0.2": {
+   "q": {
+    "standard": 0.04145281073326652,
+    "volatility": 0.4548470142934431,
+    "kernel": 1.3027359730538393,
+    "kernel-sd": 1.0999907129698363
+   },
+   "selected": "kernel"
+  },
+  "H|GBM-D|1|0.05": {
+   "q": {
+    "standard": 0.0813838271911168,
+    "volatility": 0.8934659581626133,
+    "kernel": 2.26624170179566,
+    "kernel-sd": 2.0082441461438125
+   },
+   "selected": "standard"
+  },
+  "H|GBM-D|2|0.2": {
+   "q": {
+    "standard": 0.06955165943413728,
+    "volatility": 0.736153669616206,
+    "kernel": 1.4197295630665199,
+    "kernel-sd": 1.2109664322256575
+   },
+   "selected": "kernel"
+  },
+  "H|GBM-D|2|0.05": {
+   "q": {
+    "standard": 0.14714085691213816,
+    "volatility": 1.7602974302523602,
+    "kernel": 3.2476538533101085,
+    "kernel-sd": 2.364914374657869
+   },
+   "selected": "standard"
+  },
+  "H|GBM-D|4|0.2": {
+   "q": {
+    "standard": 0.10807484281634595,
+    "volatility": 1.1754387757789733,
+    "kernel": 1.573844063765923,
+    "kernel-sd": 1.4555995227555352
+   },
+   "selected": "standard"
+  },
+  "H|GBM-D|4|0.05": {
+   "q": {
+    "standard": 0.2103064196941096,
+    "volatility": 2.220272236998112,
+    "kernel": 2.8624507471602785,
+    "kernel-sd": 2.6994754423042204
+   },
+   "selected": "standard"
+  },
+  "K|GBM-D|1|0.2": {
+   "q": {
+    "standard": 0.04188580399832532,
+    "volatility": 0.4548470142934431,
+    "kernel": 1.321668407577495,
+    "kernel-sd": 1.0709861317224298
+   },
+   "selected": "kernel"
+  },
+  "K|GBM-D|1|0.05": {
+   "q": {
+    "standard": 0.08253715907399377,
+    "volatility": 0.8901575846771829,
+    "kernel": 2.26624170179566,
+    "kernel-sd": 1.9744918153995317
+   },
+   "selected": "standard"
+  },
+  "K|GBM-D|2|0.2": {
+   "q": {
+    "standard": 0.06943297679014923,
+    "volatility": 0.736153669616206,
+    "kernel": 1.3997566809537445,
+    "kernel-sd": 1.2099629670954923
+   },
+   "selected": "kernel"
+  },
+  "K|GBM-D|2|0.05": {
+   "q": {
+    "standard": 0.14714085691213816,
+    "volatility": 1.759775813178759,
+    "kernel": 3.2476336092200175,
+    "kernel-sd": 2.4237442034380736
+   },
+   "selected": "standard"
+  },
+  "K|GBM-D|4|0.2": {
+   "q": {
+    "standard": 0.10807484281634595,
+    "volatility": 1.1754387757789733,
+    "kernel": 1.573844063767874,
+    "kernel-sd": 1.4555995227555352
+   },
+   "selected": "standard"
+  },
+  "K|GBM-D|4|0.05": {
+   "q": {
+    "standard": 0.21007902688332172,
+    "volatility": 2.220272236998112,
+    "kernel": 2.8624507471602785,
+    "kernel-sd": 2.6994754423042204
+   },
+   "selected": "standard"
+  },
+  "Combo|1|0.2": {
+   "q": {
+    "standard": 0.03713387903403364,
+    "volatility": 0.42835303547382375,
+    "kernel": 1.2511591361552181,
+    "kernel-sd": 1.0648062611039208
+   },
+   "selected": "kernel"
+  },
+  "Combo|1|0.05": {
+   "q": {
+    "standard": 0.0764152586633699,
+    "volatility": 0.8912203451823364,
+    "kernel": 2.169364244993033,
+    "kernel-sd": 1.9416982404351175
+   },
+   "selected": "kernel"
+  },
+  "Combo|2|0.2": {
+   "q": {
+    "standard": 0.06493370160317709,
+    "volatility": 0.682207690114455,
+    "kernel": 1.347398473341153,
+    "kernel-sd": 1.1539649364217464
+   },
+   "selected": "kernel"
+  },
+  "Combo|2|0.05": {
+   "q": {
+    "standard": 0.14718556046771153,
+    "volatility": 1.5380032442438216,
+    "kernel": 2.79850144685601,
+    "kernel-sd": 2.2471843121001194
+   },
+   "selected": "standard"
+  },
+  "Combo|4|0.2": {
+   "q": {
+    "standard": 0.10223144761815796,
+    "volatility": 1.1007707596986314,
+    "kernel": 1.504980118888908,
+    "kernel-sd": 1.3235967827453217
+   },
+   "selected": "kernel"
+  },
+  "Combo|4|0.05": {
+   "q": {
+    "standard": 0.21405717037139696,
+    "volatility": 2.0986682318545085,
+    "kernel": 2.7203831651045416,
+    "kernel-sd": 2.557372461316822
+   },
+   "selected": "standard"
+  },
+  "GBM-AK|1|0.2": {
+   "q": {
+    "standard": 0.03851842748780537,
+    "volatility": 0.4493891131974357,
+    "kernel": 1.2949328388962147,
+    "kernel-sd": 1.0966307566349693
+   },
+   "selected": "kernel"
+  },
+  "GBM-AK|1|0.05": {
+   "q": {
+    "standard": 0.07757454084157483,
+    "volatility": 0.9301266061355025,
+    "kernel": 2.29869124761551,
+    "kernel-sd": 2.067141963144916
+   },
+   "selected": "kernel"
+  },
+  "GBM-AK|2|0.2": {
+   "q": {
+    "standard": 0.06292417955973133,
+    "volatility": 0.7038406228812365,
+    "kernel": 1.400185913886166,
+    "kernel-sd": 1.1676488530326732
+   },
+   "selected": "kernel"
+  },
+  "GBM-AK|2|0.05": {
+   "q": {
+    "standard": 0.1469824301018379,
+    "volatility": 1.4928171553294947,
+    "kernel": 2.7941968958558108,
+    "kernel-sd": 2.3484904690814528
+   },
+   "selected": "standard"
+  },
+  "GBM-AK|4|0.2": {
+   "q": {
+    "standard": 0.10244990243598404,
+    "volatility": 1.1322746908294414,
+    "kernel": 1.5595551407740247,
+    "kernel-sd": 1.3613157273116696
+   },
+   "selected": "kernel"
+  },
+  "GBM-AK|4|0.05": {
+   "q": {
+    "standard": 0.21683914898597248,
+    "volatility": 2.1225117137171643,
+    "kernel": 2.692482324553461,
+    "kernel-sd": 2.590994947879084
+   },
+   "selected": "standard"
+  },
+  "GBM-A|1|0.2": {
+   "q": {
+    "standard": 0.03960721350664495,
+    "volatility": 0.44766731549412553,
+    "kernel": 1.2943116098738747,
+    "kernel-sd": 1.0978862049523308
+   },
+   "selected": "kernel"
+  },
+  "GBM-A|1|0.05": {
+   "q": {
+    "standard": 0.08058871818411678,
+    "volatility": 0.9463836101672237,
+    "kernel": 2.3480908200320383,
+    "kernel-sd": 2.0948977896880225
+   },
+   "selected": "kernel"
+  },
+  "GBM-A|2|0.2": {
+   "q": {
+    "standard": 0.06236549951133871,
+    "volatility": 0.7017376695532558,
+    "kernel": 1.3495885074997807,
+    "kernel-sd": 1.169518931101863
+   },
+   "selected": "kernel"
+  },
+  "GBM-A|2|0.05": {
+   "q": {
+    "standard": 0.14502219908847377,
+    "volatility": 1.465452376817835,
+    "kernel": 2.6935668900585954,
+    "kernel-sd": 2.1436131953017714
+   },
+   "selected": "standard"
+  },
+  "GBM-A|4|0.2": {
+   "q": {
+    "standard": 0.10100514781789524,
+    "volatility": 1.0781284862506741,
+    "kernel": 1.5009923837631145,
+    "kernel-sd": 1.282131740886532
+   },
+   "selected": "kernel"
+  },
+  "GBM-A|4|0.05": {
+   "q": {
+    "standard": 0.20820506910232314,
+    "volatility": 2.00489473941452,
+    "kernel": 2.512866774917166,
+    "kernel-sd": 2.439129512548299
+   },
+   "selected": "kernel"
+  },
+  "ARIMA|1|0.2": {
+   "q": {
+    "standard": 0.0519533595140709,
+    "volatility": 0.608023049419223,
+    "kernel": 1.6626631862137646,
+    "kernel-sd": 1.3233982091314185
+   },
+   "selected": "standard"
+  },
+  "ARIMA|1|0.05": {
+   "q": {
+    "standard": 0.099695551178358,
+    "volatility": 1.2921498843518826,
+    "kernel": 3.2375532493803543,
+    "kernel-sd": 2.627475183359172
+   },
+   "selected": "standard"
+  },
+  "ARIMA|2|0.2": {
+   "q": {
+    "standard": 0.07196693104529545,
+    "volatility": 0.7884896010750946,
+    "kernel": 1.599556746798415,
+    "kernel-sd": 1.121977685576221
+   },
+   "selected": "standard"
+  },
+  "ARIMA|2|0.05": {
+   "q": {
+    "standard": 0.14668113720828585,
+    "volatility": 1.5932209138707227,
+    "kernel": 2.828840520060808,
+    "kernel-sd": 2.610569673370907
+   },
+   "selected": "standard"
+  },
+  "ARIMA|4|0.2": {
+   "q": {
+    "standard": 0.10608723322479481,
+    "volatility": 1.1208313940552708,
+    "kernel": 1.4807574005364006,
+    "kernel-sd": 1.1385614523290353
+   },
+   "selected": "standard"
+  },
+  "ARIMA|4|0.05": {
+   "q": {
+    "standard": 0.20697916284372755,
+    "volatility": 2.1330562988709265,
+    "kernel": 2.873744393103791,
+    "kernel-sd": 2.297363603809252
+   },
+   "selected": "standard"
+  },
+  "ETS|1|0.2": {
+   "q": {
+    "standard": 0.053457312097278054,
+    "volatility": 0.5760543307011481,
+    "kernel": 1.731954178258849,
+    "kernel-sd": 1.347999032339019
+   },
+   "selected": "standard"
+  },
+  "ETS|1|0.05": {
+   "q": {
+    "standard": 0.10685550451680545,
+    "volatility": 1.390419452438465,
+    "kernel": 3.5531318427513234,
+    "kernel-sd": 2.524973219646574
+   },
+   "selected": "standard"
+  },
+  "ETS|2|0.2": {
+   "q": {
+    "standard": 0.07734783392042258,
+    "volatility": 0.8553919799585267,
+    "kernel": 1.743054585424234,
+    "kernel-sd": 1.176236318040754
+   },
+   "selected": "standard"
+  },
+  "ETS|2|0.05": {
+   "q": {
+    "standard": 0.1576403130437696,
+    "volatility": 1.7840755968210587,
+    "kernel": 3.2568629853977225,
+    "kernel-sd": 2.3310729833924535
+   },
+   "selected": "standard"
+  },
+  "ETS|4|0.2": {
+   "q": {
+    "standard": 0.12864808175530457,
+    "volatility": 1.1949292615373939,
+    "kernel": 1.6385407086222024,
+    "kernel-sd": 1.2507247386755052
+   },
+   "selected": "standard"
+  },
+  "ETS|4|0.05": {
+   "q": {
+    "standard": 0.23022317030136968,
+    "volatility": 2.5294395268703234,
+    "kernel": 3.2976597275475217,
+    "kernel-sd": 2.333751363586778
+   },
+   "selected": "standard"
+  },
+  "H|SN|1|0.2": {
+   "q": {
+    "standard": 0.06483244623558082,
+    "volatility": 0.558457550976572,
+    "kernel": 1.6918278424678537,
+    "kernel-sd": 1.211629035926751
+   },
+   "selected": "kernel-sd"
+  },
+  "H|SN|1|0.05": {
+   "q": {
+    "standard": 0.1511487337404699,
+    "volatility": 1.3944219230233543,
+    "kernel": 4.282305925726398,
+    "kernel-sd": 2.0892165399682625
+   },
+   "selected": "kernel-sd"
+  },
+  "H|SN|2|0.2": {
+   "q": {
+    "standard": 0.12167773631176079,
+    "volatility": 0.9501794462806277,
+    "kernel": 1.8394351646234257,
+    "kernel-sd": 1.372702813689226
+   },
+   "selected": "kernel-sd"
+  },
+  "H|SN|2|0.05": {
+   "q": {
+    "standard": 0.25726494219486945,
+    "volatility": 2.8528355824378355,
+    "kernel": 5.78793720443084,
+    "kernel-sd": 2.084154836220442
+   },
+   "selected": "kernel-sd"
+  },
+  "H|SN|4|0.2": {
+   "q": {
+    "standard": 0.19663124885120747,
+    "volatility": 1.553992216660883,
+    "kernel": 2.0706762149782416,
+    "kernel-sd": 1.4363231357801776
+   },
+   "selected": "kernel-sd"
+  },
+  "H|SN|4|0.05": {
+   "q": {
+    "standard": 0.3778282391657116,
+    "volatility": 4.776807201359256,
+    "kernel": 6.130284242951469,
+    "kernel-sd": 2.217549490149883
+   },
+   "selected": "kernel-sd"
+  }
+ }
+}

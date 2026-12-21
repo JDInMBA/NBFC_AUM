@@ -1,0 +1,35 @@
+{
+ "1": {
+  "selected": "H|GBM-D + GBM-AK",
+  "selected_test": 2.687910067414825,
+  "best_no_kernel_by_calib": "GBM-A + GBM-AK + ARIMA",
+  "best_no_kernel_test": 2.7746477087602317,
+  "p_selected_vs_no_kernel": 0.031463570470037554,
+  "best_single_by_calib": "GBM-AK",
+  "best_single_test": 2.774177205537103,
+  "p_selected_vs_single": 0.005222660817504535,
+  "oracle_best_test": 2.6795275033644406
+ },
+ "2": {
+  "selected": "GBM-A + GBM-AK + ARIMA",
+  "selected_test": 4.522378927399372,
+  "best_no_kernel_by_calib": "GBM-A + GBM-AK + ARIMA",
+  "best_no_kernel_test": 4.522378927399372,
+  "p_selected_vs_no_kernel": NaN,
+  "best_single_by_calib": "GBM-A",
+  "best_single_test": 4.666272167510536,
+  "p_selected_vs_single": 0.0004175554965876929,
+  "oracle_best_test": 4.4949170131706
+ },
+ "4": {
+  "selected": "H|GBM-D + GBM-A + ARIMA",
+  "selected_test": 6.520515396992631,
+  "best_no_kernel_by_calib": "GBM-A + ARIMA + ADL|GBM-D",
+  "best_no_kernel_test": 6.68961930452744,
+  "p_selected_vs_no_kernel": 0.00705714126398303,
+  "best_single_by_calib": "GBM-A",
+  "best_single_test": 7.218081763177181,
+  "p_selected_vs_single": 8.979948940201941e-12,
+  "oracle_best_test": 6.453961223759593
+ }
+}

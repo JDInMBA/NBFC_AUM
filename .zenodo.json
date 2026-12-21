@@ -1,0 +1,21 @@
+{
+  "title": "Replication package: How Much of Credit Growth Is Already Decided? Carry, Origination and the Loan Books of Indian Non-Banking Financial Companies",
+  "upload_type": "software",
+  "description": "Python code, quarterly data and result files that reproduce every table and figure of the article. The data are compiled from the public disclosures of CreditAccess Grameen Ltd. and Cholamandalam Investment and Finance Co. Ltd.",
+  "creators": [
+    {
+      "name": "Deore, Jay Raviraj",
+      "affiliation": "Symbiosis Institute of Management Studies, Symbiosis International (Deemed University), Pune, India"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "credit growth",
+    "loan-book forecasting",
+    "run-off kernel",
+    "machine learning",
+    "non-banking financial companies",
+    "India"
+  ]
+}

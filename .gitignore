@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Large regenerated outputs (about 55 MB each; run_forecast_stage2.py writes them)
+results/exp2_forecasts*.csv
+results/models.pkl
+results/seasonal_sensitivity/
+
+# The manuscript and submission material are not part of the replication package
+paper/
+*.docx
+*.pdf
+SUBMISSION_GUIDE*
+JOURNAL_GUIDE*
+INDEPENDENT_REVIEW*
+VERIFY.md
+cover_letter*
+title_page*
+manuscript*
+ESM_1*
